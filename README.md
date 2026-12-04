@@ -22,9 +22,3 @@ A command-line To-Do List application built in Java. This project was originally
 - **Python to Java Translation**: Adapted Python dictionaries to Java custom objects (`Task` class).
 - **File Persistence**: Replaced Python's JSON module with native Java file reading/writing using a custom delimiter format.
 - **Exception Safety**: Learned how to prevent the program from crashing when the user types a letter instead of a number.
-
-## 💻 How to run the project
-
-1. Make sure you have the Java Development Kit (JDK) installed.
-2. Clone the repository:
-   ```bash
