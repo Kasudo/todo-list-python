@@ -1,24 +1,30 @@
-# To-Do List (Python + SQLite)
+# Java To-Do List (CLI)
 
-## 📌 What is this?
-A simple command-line application to manage a To-Do list. It uses Python to handle the logic and SQLite as a local database to store the tasks permanently.
+## 📌 Project Overview
+A command-line To-Do List application built in Java. This project was originally developed in Python and later translated to Java to practice Object-Oriented Programming (OOP) and File I/O operations. It allows users to manage daily tasks with persistent local storage.
 
 ## 🚀 Features
-- Add a new task.
-- View all tasks.
-- (Optional: Delete a task).
+- **Add Task**: Create a new task with a description.
+- **View Tasks**: Display all current tasks with a visual status indicator (✔ for done).
+- **Mark as Done**: Update the status of a specific task.
+- **Delete Task**: Remove a task from the list.
+- **Persistent Storage**: Tasks are saved to a local text file (`tasks.txt`) so data is not lost when the program closes.
 
-## 🛠️ Technologies Used
-- Python 3
-- SQLite3 (built-in Python library)
+## 🛠️ Technologies & Concepts Used
+- **Language**: Java
+- **OOP**: Classes, Objects, Encapsulation (Getters/Setters)
+- **Data Structures**: `ArrayList` for dynamic array management
+- **File I/O**: `BufferedReader` and `BufferedWriter` for reading/writing to a text file
+- **Exception Handling**: `try-catch` blocks for handling `NumberFormatException` and `IOException`
+- **CLI**: `Scanner` for user input
 
 ## 🧠 What did I learn?
-- How to connect a Python script to a SQLite database.
-- How to execute SQL queries (`INSERT`, `SELECT`, `DELETE`) from Python.
-- How to handle a simple Command Line Interface (CLI) loop.
+- **Python to Java Translation**: Adapted Python dictionaries to Java custom objects (`Task` class).
+- **File Persistence**: Replaced Python's JSON module with native Java file reading/writing using a custom delimiter format.
+- **Exception Safety**: Learned how to prevent the program from crashing when the user types a letter instead of a number.
 
-## 💻 How to run it
-1. Make sure Python 3 is installed.
-2. Clone this repository.
-3. Run the script:
-```bash
+## 💻 How to run the project
+
+1. Make sure you have the Java Development Kit (JDK) installed.
+2. Clone the repository:
+   ```bash
